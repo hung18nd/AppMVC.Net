@@ -1,0 +1,12 @@
+@model TestMVC.Models.ProductModel
+@{
+    Layout = "_Layout";
+}
+<div class="card bg-info text-white">
+    <h1 class="card-header">Product Details: @Model.Name</h1>
+    <div class="card-body">
+        <p class="card-text">ID: @Model.Id</p>
+        <p class="card-text">Name: @Model.Name</p>
+        <p class="card-text">Price: @Model.Price.ToString("C")</p>
+    </div>
+</div>

@@ -1,0 +1,18 @@
+@model TestMVC.Models.ProductModel
+@{
+    ViewData["Title"] = "Product Information";
+    var product = ViewBag.Product as ProductModel;
+    Layout = "_Layout";
+}
+@if (product != null)
+{
+    <p>@ViewData["Title"]</p>
+<div class="card bg-warning text-white">
+    <h1 class="card-header">Product Details: @product.Name</h1>
+    <div class="card-body">
+        <p class="card-text">ID: @product.Id</p>
+        <p class="card-text">Name: @product.Name</p>
+            <p class="card-text">Price: @product.Price.ToString("C")</p>
+        </div>
+</div>
+}
